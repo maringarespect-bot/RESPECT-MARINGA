@@ -1,0 +1,8 @@
+{
+  "name": "Copy of BizGrow - Smart Business Directory",
+  "description": "A modern business directory builder with AI-powered description generation and location mapping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
